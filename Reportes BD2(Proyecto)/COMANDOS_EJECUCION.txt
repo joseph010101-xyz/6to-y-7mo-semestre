@@ -1,0 +1,112 @@
+═══════════════════════════════════════════════════════════════════════════════════
+🎯 COMANDOS PARA EJECUTAR CADA ANÁLISIS DE FORMA MANUAL
+═══════════════════════════════════════════════════════════════════════════════════
+
+📋 INSTRUCCIONES:
+1. Abre PowerShell o la terminal de VS Code
+2. Navega a la carpeta del proyecto (si no estás ahí):
+   cd "C:\Users\flore\OneDrive\Escritorio\Reportes BD2(Proyecto)"
+3. Copia y pega el comando del análisis que deseas ejecutar
+
+═══════════════════════════════════════════════════════════════════════════════════
+
+📊 ANÁLISIS 1: EFICIENCIA DE VENTAS Y ROI
+═══════════════════════════════════════════════════════════════════════════════════
+Descripción: Analiza el retorno de inversión (ROI) de cada empleado
+Resultado: resultados_analisis/analisis1_eficiencia_ventas.png
+
+COMANDO:
+C:/Users/flore/AppData/Local/Programs/Python/Python314/python.exe analisis1.py
+
+═══════════════════════════════════════════════════════════════════════════════════
+
+📦 ANÁLISIS 3: ESTRATEGIA DE CARTERA DE PRODUCTOS
+═══════════════════════════════════════════════════════════════════════════════════
+Descripción: Clasifica productos en Premium vs Accesible y optimiza inventario
+Resultado: resultados_analisis/analisis3_reglas_inventario.png
+
+COMANDO:
+C:/Users/flore/AppData/Local/Programs/Python/Python314/python.exe analisis3.py
+
+═══════════════════════════════════════════════════════════════════════════════════
+
+🎯 ANÁLISIS 4: POSICIONAMIENTO DE MERCADO
+═══════════════════════════════════════════════════════════════════════════════════
+Descripción: Segmenta productos por público objetivo (Unisex, Hombre, Mujer)
+Resultado: resultados_analisis/analisis4_posicionamiento_mercado.png
+
+COMANDO:
+C:/Users/flore/AppData/Local/Programs/Python/Python314/python.exe analisis4.py
+
+═══════════════════════════════════════════════════════════════════════════════════
+
+👥 ANÁLISIS 5: SEGMENTACIÓN DE CLIENTES (RFM)
+═══════════════════════════════════════════════════════════════════════════════════
+Descripción: Segmenta clientes en VIP/Premium, Estándar y Ocasional
+Resultado: resultados_analisis/analisis5_segmentacion_clientes.png
+
+COMANDO:
+C:/Users/flore/AppData/Local/Programs/Python/Python314/python.exe analisis5.py
+
+═══════════════════════════════════════════════════════════════════════════════════
+
+🚀 EJECUTAR TODOS LOS ANÁLISIS EN SECUENCIA
+═══════════════════════════════════════════════════════════════════════════════════
+Este comando ejecuta los 4 análisis disponibles uno tras otro:
+
+COMANDO:
+C:/Users/flore/AppData/Local/Programs/Python/Python314/python.exe analisis1.py ; C:/Users/flore/AppData/Local/Programs/Python/Python314/python.exe analisis3.py ; C:/Users/flore/AppData/Local/Programs/Python/Python314/python.exe analisis4.py ; C:/Users/flore/AppData/Local/Programs/Python/Python314/python.exe analisis5.py
+
+═══════════════════════════════════════════════════════════════════════════════════
+
+⚠️ NOTA SOBRE EL ANÁLISIS 2
+═══════════════════════════════════════════════════════════════════════════════════
+El Análisis 2 (Retención de Talento) no está disponible porque todos los 
+empleados tienen el mismo estado en la base de datos. Para que funcione,
+se necesita variabilidad en el campo "estado" de la tabla Empleado.
+
+═══════════════════════════════════════════════════════════════════════════════════
+
+💡 ATAJOS RÁPIDOS (Versión Corta)
+═══════════════════════════════════════════════════════════════════════════════════
+
+Si python.exe está en tu PATH, puedes usar estos comandos más cortos:
+
+python analisis1.py
+python analisis3.py
+python analisis4.py
+python analisis5.py
+
+O todos juntos:
+python analisis1.py ; python analisis3.py ; python analisis4.py ; python analisis5.py
+
+═══════════════════════════════════════════════════════════════════════════════════
+
+📁 UBICACIÓN DE LOS REPORTES GENERADOS
+═══════════════════════════════════════════════════════════════════════════════════
+
+Todos los gráficos se guardan en la carpeta:
+C:\Users\flore\OneDrive\Escritorio\Reportes BD2(Proyecto)\resultados_analisis\
+
+Archivos generados:
+• analisis1_eficiencia_ventas.png
+• analisis3_reglas_inventario.png
+• analisis4_posicionamiento_mercado.png
+• analisis5_segmentacion_clientes.png
+
+═══════════════════════════════════════════════════════════════════════════════════
+
+🔧 SOLUCIÓN DE PROBLEMAS
+═══════════════════════════════════════════════════════════════════════════════════
+
+Si aparece error "python no se reconoce como comando":
+→ Usa la ruta completa: C:/Users/flore/AppData/Local/Programs/Python/Python314/python.exe
+
+Si aparece error de conexión a base de datos:
+→ Verifica que SQL Server esté ejecutándose
+→ Revisa las credenciales en el archivo .env
+
+Si la ventana de matplotlib se cierra automáticamente:
+→ Es normal, el gráfico ya fue guardado en resultados_analisis/
+
+═══════════════════════════════════════════════════════════════════════════════════

@@ -1,0 +1,14 @@
+1. instalar VMware 16 Workstation
+2.- configurar la red en VMware 
+
+3.- instalar de manera predeterminada windwos server 2012 R2 DATACENTER
+4.- configurar datos de red según las instrucciones del trabajao práctico
+
+5.- instalar de manera personalizada windows 10 PRO
+6.- configurar datos de red para hacr pruebas de conectividad, 
+una vez comprobada la conectividad con el comando ping 
+se debe volver la configurarción de red a asignación IP dinámica.
+
+7.- comenzar la investigación para instalar y configurar los servicios que se pide en el TP
+
+ruta por defecto de las MV C:\Users\Usuario\AppData\Roaming\Virtual Machines

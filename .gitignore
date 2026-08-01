@@ -1,0 +1,23 @@
+# Imagenes de disco y maquinas virtuales (superan el limite de 100 MB de GitHub)
+*.iso
+*.vmdk
+*.vmx
+*.vmxf
+*.vmsd
+*.vmem
+*.nvram
+*.vdi
+*.vhd
+*.vhdx
+
+# Instaladores y comprimidos pesados
+Redes 1/VMware Workstation 16 PRO/
+Redes 1/VMware Workstation 16 PRO.rar
+Redes 1/Thunderbird Setup 78.11.0.rar
+Redes 1/hMailServer-5.6.7-B2425.rar
+Redes 1/hMailServer.exe/
+
+# Archivos temporales de Windows / Office
+Thumbs.db
+desktop.ini
+~$*
